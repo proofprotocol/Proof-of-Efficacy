@@ -202,7 +202,7 @@ Zero-knowledge proofs demonstrate that a computation was performed correctly wit
 
 ### 6.1 Standard vs. Certification
 
-This specification is published under CC BY 4.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
+This specification is published under CC BY 4.0. Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Ellrod.
 
 Certification against this standard — the right to carry the ProofStamp™ mark — is a separate function retained by Craig Ellrod as the independent test lab. The standard is open. The stamp is not.
 
