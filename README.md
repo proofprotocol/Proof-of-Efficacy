@@ -257,5 +257,5 @@ Castle Rock, Colorado
 
 ---
 
-*CC BY 4.0 — Attribution to Craig Thomas Ellrod required.*  
+*CC BY 4.0 — Attribution to Craig Ellrod required.*  
 *Proof Economy™ Standards Alliance (PESA) — proofprotocol.io*
