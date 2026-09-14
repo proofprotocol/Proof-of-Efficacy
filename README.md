@@ -3,21 +3,21 @@
 # PROOF OF EFFICACY
 ### A Standards Proposal for Adversarially-Verified AI Agent Behavior
 
-**Version:** 0.1 - Public Draft  
-**Issued by:** Craig Thomas Ellrod.  
-**Author:** Craig Ellrod, Founder & CEO  
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
-**Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.  
+**Version:** 0.1 - Public Draft
+**Issued by:** Craig Thomas Ellrod.
+**Author:** Craig Ellrod, Founder & CEO
+**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+**Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.
 
 ---
 
 ## Abstract
 
-Existing AI governance frameworks - including the Proof of Control Initiative (POCI), the CSA Autonomous Action Runtime Management (AARM) working group, and Gartner's Adversarial Exposure Validation (AEV) category - address whether AI agents acted within authorized boundaries. None of them address whether AI agents actually worked.
+Existing AI governance frameworks - including Gartner's Adversarial Exposure Validation (AEV) category - address whether AI agents acted within authorized boundaries. None of them address whether AI agents actually worked.
 
 This document proposes Proof of Efficacy (PoE) as a formal standard for cryptographically verifiable evidence that an AI agent demonstrated measurable, adversarially-tested effectiveness under real conditions - timestamped before execution, witnessed independently, and sealed against post-hoc fabrication.
 
-The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. Craig Ellrod first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under CC BY 4.0. Certification authority is retained by Craig Ellrod under the ProofStamp mark.
+The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. Craig Ellrod first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under CC BY 4.0. Certification authority is retained by Craig Thomas Ellrod under the ProofStamp mark.
 
 The author, Craig Ellrod, brings more than 30 years of offensive security experience to this standard - spanning system and device testing under adversarial conditions, red team operations, and security validation across Cisco, Armor Defense, JupiterOne, and Cequence Security. Craig's work on test environments and test products, including the System Under Test (SUT) methodology, dates back to 2004 and was documented in his book Technical Marketing. DKP is the formalization of that practice into a cryptographically verifiable, independently witnessed protocol.
 
@@ -25,7 +25,7 @@ The author, Craig Ellrod, brings more than 30 years of offensive security experi
 
 ### 1.1 The Control-Efficacy Gap
 
-The AI governance ecosystem has converged on a common architecture: define what an AI agent is authorized to do, log what it did, and verify that the two match. POCI's five domains - Privacy, Portability, Verifiability, Security, and Identity - operationalize this architecture with cryptographic rigor.
+The AI governance ecosystem has converged on a common architecture: define what an AI agent is authorized to do, log what it did, and verify that the two match. Control frameworks operationalize this architecture with cryptographic rigor, typically organized around domains such as privacy, portability, verifiability, security, and identity.
 
 This architecture answers one question: did the agent stay in bounds?
 
@@ -38,15 +38,16 @@ An AI agent that executes an authorized action and fails adversarially is indist
 Control proof establishes procedural compliance. Efficacy requires adversarial validation. These are structurally different claims:
 
 - A penetration test that completes every authorized step but misses the critical vulnerability produces a valid control log and a false assurance.
-- An AI agent that executes an authorized remediation action that fails to neutralize a threat produces a valid POCI Verifiability record and a compromised environment.
+- An AI agent that executes an authorized remediation action that fails to neutralize a threat produces a valid control-verifiability record and a compromised environment.
 - A vendor attestation that an AI system performs at benchmark levels under controlled conditions produces a valid compliance artifact and no evidence of real-world adversarial performance.
+
 Without proof of efficacy, AI governance is a well-documented liability, not a verified capability.
 
 ### 1.3 Market Conditions
 
 As of mid-2025, no multi-stakeholder standard for AI agent efficacy verification exists. The Linux Foundation, ISO, NIST, IEEE, and CEN/CENELEC have confirmed the gap in the control domain. The efficacy domain is a superset of that gap.
 
-Without a standard, any vendor can claim its AI agents are effective. With a standard, those claims are testable. This is the same structural condition that motivated the Open Source Initiative's definition work in the late 1990s and POCI's formation in 2025.
+Without a standard, any vendor can claim its AI agents are effective. With a standard, those claims are testable. This is the same structural condition that motivated the Open Source Initiative's definition work in the late 1990s and the formation of AI governance standards bodies in 2025.
 
 ## 2. Definitions
 
@@ -61,7 +62,7 @@ The following terms are defined for the purposes of this standard:
 | Proof of Efficacy (PoE) | A cryptographically verifiable record demonstrating that an AI agent's action was committed before execution, witnessed independently, and produced a measurable outcome under adversarial conditions. |
 | Defensible Knowledge Proof (DKP) | The five-tier corroboration protocol developed by Craig Ellrod that implements PoE: Activated, Committed, Witnessed, Analyzed, Sealed. |
 | NIST Randomness Beacon | The NIST Interoperability Beacon, a publicly verifiable source of randomness used as a temporal anchor for pre-execution commitments. |
-| ProofStamp | The Craig Ellrod certification mark issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
+| ProofStamp | A certification mark of Craig Thomas Ellrod, issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
 | ProofRegister | The Craig Ellrod public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
 | ProofVault | The Craig Ellrod private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
 | Post-Hoc Fabrication | The act of constructing evidence of efficacy after the outcome is known. PoE is architecturally designed to make post-hoc fabrication cryptographically detectable. |
@@ -74,9 +75,10 @@ This standard applies to any AI agent, automated system, or autonomous process t
 
 - AI-powered cybersecurity tools (penetration testing, threat detection, vulnerability assessment)
 - Autonomous AI agents executing decisions on behalf of enterprises
-- Agentic AI systems operating within AARM-conformant authorization frameworks
+- Agentic AI systems operating within authorization and receipt frameworks
 - AI vendors making benchmark or performance claims to enterprise buyers
 - AI systems operating under regulatory oversight requiring demonstrated capability
+
 ### 3.2 Requirements
 
 #### 3.2.1 MUST Requirements
@@ -90,6 +92,7 @@ A conformant PoE implementation MUST:
 - Submit the complete record - commitment, beacon value, execution log, and outcome - to an independent witness for verification.
 - Seal the record with a cryptographic hash chain that renders post-hoc modification detectable.
 - Publish the sealed record to a publicly queryable registry.
+
 #### 3.2.2 SHOULD Requirements
 
 A conformant PoE implementation SHOULD:
@@ -98,14 +101,16 @@ A conformant PoE implementation SHOULD:
 - Anchor sealed records to a public blockchain or distributed ledger for independent verification.
 - Include adversarial frameworks, such as MITRE ATT&CK and ATLAS, TTP identifiers for adversarial conditions where applicable.
 - Provide machine-readable output compatible with threat intelligence interchanges, such as STIX and TAXII, for threat intelligence integration.
-- Align with POCI Verifiability domain requirements where control proof and efficacy proof overlap.
+- Align with existing control-proof verifiability requirements where control proof and efficacy proof overlap.
+
 #### 3.2.3 MAY Requirements
 
 A conformant PoE implementation MAY:
 
 - Use ProofStamp as the certification mark upon successful completion.
 - Register sealed records in ProofRegister for public query.
-- Align with AARM Attested tier requirements for agentic AI authorization contexts.
+- Align with existing high-assurance authorization tier requirements for agentic AI contexts.
+
 ### 3.3 The DKP Five-Tier Corroboration Model
 
 The Defensible Knowledge Proof protocol implements the PoE standard through five sequential tiers. Each tier is a necessary condition for the next. No tier may be skipped.
@@ -132,7 +137,7 @@ The critical distinction from a standard behavioral log: a wire or wireless capt
 
 ### 4.1 Two Classes of Agent
 
-Current AI governance frameworks - POCI, AARM, AEV, and every AI security startup building policy engines and guardrails - operate on an implicit assumption: there is one class of agent, the application agent, and the question is whether it behaved according to policy.
+Current AI governance frameworks - authorization and control standards, AEV, and every AI security startup building policy engines and guardrails - operate on an implicit assumption: there is one class of agent, the application agent, and the question is whether it behaved according to policy.
 
 This assumption is wrong. There are two distinct agent classes operating simultaneously in any governed AI environment, and they require separate proof regimes.
 
@@ -143,7 +148,7 @@ This assumption is wrong. There are two distinct agent classes operating simulta
 
 ### 4.2 The Gap No One Has Addressed
 
-Every AI governance framework published to date - POCI, AARM, AEV, and the policy engine and guardrail products built around them - addresses the application agent. None of them address the security agent.
+Every AI governance framework published to date - authorization and control standards, AEV, and the policy engine and guardrail products built around them - addresses the application agent. None of them address the security agent.
 
 The policy engine governs the application agent. The guardrail constrains it. The behavioral log records what it did. None of these mechanisms produce verifiable proof that a security agent was present, activated, and effective before the application agent ran.
 
@@ -165,29 +170,24 @@ A complete Proof of Efficacy record for any governed AI environment addresses tw
 
 - Security Agent PoE (MUST): cryptographic proof that the security agent was activated before the application agent ran, detected adversarial conditions, and demonstrably stopped or permitted agent actions under those conditions. This is a mandatory requirement. Without it, no PoE claim is valid.
 - Application Agent PoE (MAY): cryptographic proof that the application agent behaved according to policy, was not acting nefariously, and was not successfully targeted by an adversary. This is an optional extension that strengthens the overall proof record.
+
 Neither proof chain substitutes for the other. An application agent that behaved correctly provides no evidence that the security agent worked - the application agent may have behaved correctly because no attack occurred, or because the attack succeeded and the agent was operating under adversary control. A security agent that produced a clean log provides no evidence of what the application agent actually did.
 
 Both chains must be present, independently witnessed, and temporally anchored before execution. This is the Dual Proof Requirement. No current standard imposes it. PoE does.
 
 ## 5. Relationship to Existing Frameworks
 
-### 5.1 POCI (Proof of Control Initiative)
+### 5.1 Control and Authorization Standards
 
-POCI establishes cryptographic evidence that AI agents acted within authorized boundaries across five domains: Privacy, Portability, Verifiability, Security, and Identity. PoE is complementary to POCI, not competitive.
+A parallel category of AI governance frameworks establishes cryptographic evidence that AI agents acted within authorized boundaries, typically across domains such as privacy, portability, verifiability, security, and identity. PoE is complementary to these frameworks, not competitive.
 
-The POCI Verifiability domain establishes what an agent did. PoE establishes whether it worked. PoE is a complementary standard that sits above the POCI stack - control without efficacy is a well-documented liability, not a verified capability.
+Control-verifiability requirements establish what an agent did. PoE establishes whether it worked. PoE is a complementary standard that sits above the control-proof stack - control without efficacy is a well-documented liability, not a verified capability.
 
-POCI defines three conformance levels:
+Frameworks in this category typically define conformance in tiers moving from self-declared documentation, through independent third-party assessment, to continuous, ongoing validation - each successive tier requiring a stronger and more sustained form of independent evidence than the last.
 
-- Level 1: Self-Declared - the organization documents its cryptographic evidence capabilities and publishes a PoC Conformance Statement.
-- Level 2: Third-Party Assessed - an independent qualified assessor validates that the cryptographic mechanisms work as claimed.
-- Level 3: Continuously Monitored - cryptographic evidence is generated and validated on an ongoing basis, not assessed at a point in time.
+### 5.2 Runtime Authorization Standards
 
-### 5.2 CSA AARM (Autonomous Action Runtime Management)
-
-AARM defines authorization and receipt mechanisms for agentic AI systems. The AARM Attested tier - the highest conformance tier, above Core and Extended - requires independent third-party verification. PoE provides the efficacy verification layer that satisfies Attested tier requirements for demonstrated capability.
-
-Craig Ellrod holds a CSA AARM working group seat and has contributed to witness class definitions, chain of custody standards, and hash-chaining requirements within the AARM specification.
+A related category of standards defines authorization and receipt mechanisms for agentic AI systems, typically with a highest conformance tier requiring independent third-party verification. PoE provides the efficacy verification layer that satisfies this highest tier's requirements for demonstrated capability.
 
 ### 5.3 Gartner AEV (Adversarial Exposure Validation) and CAE (Continuous Adversarial Evaluation)
 
@@ -213,11 +213,11 @@ ZKP proves computation. DKP proves temporal reality. ZKP cannot establish that a
 
 This standard is published under Creative Commons Attribution 4.0 International (CC BY 4.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
 
-Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Craig Ellrod. The standard is open. The stamp is not.
+Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Craig Thomas Ellrod. The standard is open. The stamp is not.
 
 ### 6.2 ProofStamp
 
-ProofStamp is the Craig Ellrod certification mark issued upon successful completion of a DKP pipeline. ProofStamp functions as both a visual badge and a verifiable credential anchored in ProofRegister. Enterprises, AI vendors, and regulators can independently verify any ProofStamp by querying ProofRegister with the associated record hash.
+ProofStamp is a certification mark of Craig Thomas Ellrod, issued upon successful completion of a DKP pipeline. ProofStamp functions as both a visual badge and a verifiable credential anchored in ProofRegister. Enterprises, AI vendors, and regulators can independently verify any ProofStamp by querying ProofRegister with the associated record hash.
 
 ### 6.3 ProofRegister
 
@@ -233,10 +233,9 @@ ProofVault contents are produced on demand for audit, litigation, regulatory rev
 
 Craig Ellrod invites comment and participation from:
 
-- POCI founding members and the Advanced AI Society
-- CSA AARM working group participants
 - NIST, ISO, IEEE, and Linux Foundation standards bodies
 - Enterprise AI buyers, AI vendors, and independent security researchers
+
 Contributions to this standard that result in adopted specification language will be credited. Contributors do not acquire IP rights to the DKP protocol, ProofStamp mark, or ProofRegister platform.
 
 Working group inquiries: craigellrod.com
@@ -256,9 +255,9 @@ The following timeline establishes proof of the Proof Economy category and the D
 - 1 January 2026: First independent temporal anchor recorded against NIST Randomness Beacon pulse 1595005, verifiable at https://beacon.nist.gov/beacon/2.0/chain/2/pulse/1595005
 - February 28, 2026: Earliest provisional patent application filed (HV-PROV-001). Six total provisional applications filed (HV-PROV-001 through HV-PROV-006), covering the DKP Protocol, Proof Exchange, AgentTwin, and Proof Correlation ID (PCID) architecture. Patent conversion deadlines: February–March 2027.
 - March 24, 2026: Gartner releases the Adversarial Exposure Validation (AEV) category - ten months after Craig Ellrod coined the Proof Economy and Continuous Adversarial Evaluation (CAE) categories.
-- 2025–2026: Craig Ellrod holds CSA AARM working group seat and contributes specification language including witness class definitions, chain of custody standards, and hash-chaining requirements.
 - May 26, 2026: Craig Ellrod's solution registered in DoD CDAO Tradewinds at TRL 7, awardable.
 - July 2026: This standards proposal published.
+
 ## 9. Contact
 
 Craig Ellrod
@@ -268,4 +267,4 @@ craigellrod.com | ProofRegister.com
 
 License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-> *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Ellrod.*
+> *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Thomas Ellrod.*
