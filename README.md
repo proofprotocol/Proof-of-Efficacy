@@ -4,6 +4,7 @@
 ### A Standards Proposal for Adversarially-Verified AI Agent Behavior
 
 **Version:** 0.1 - Public Draft
+**Document ID:** PP-SPEC-014
 **Issued by:** HACKERverse® / Nebulonium, Inc.
 **Author:** Craig Ellrod, Founder & CEO
 **License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
