@@ -47,6 +47,8 @@ Without proof of efficacy, AI governance is a well-documented liability, not a v
 
 As of mid-2025, no multi-stakeholder standard for AI agent efficacy verification exists. The Linux Foundation, ISO, NIST, IEEE, and CEN/CENELEC have confirmed the gap in the control domain. The efficacy domain is a superset of that gap.
 
+Attestation establishes properties of the execution environment. Behavioral evidence establishes what an agent did. Outcome evidence establishes what happened to the target. Proof of Efficacy establishes whether a control produced the claimed outcome against a defined adversarial condition. Neither attestation nor behavioral evidence alone constitutes Proof of Efficacy.
+
 Without a standard, any vendor can claim its AI agents are effective. With a standard, those claims are testable. This is the same structural condition that motivated the Open Source Initiative's definition work in the late 1990s and the formation of AI governance standards bodies in 2025.
 
 ## 2. Definitions
