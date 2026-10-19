@@ -7,7 +7,7 @@
 **Document ID:** PP-SPEC-014
 **Issued by:** HACKERverse® / Nebulonium, Inc.
 **Author:** Craig Ellrod, Founder & CEO
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+**License:** Apache License 2.0 (Apache License 2.0)
 **Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.
 
 ---
@@ -18,7 +18,7 @@ Existing AI governance frameworks - including Gartner's Adversarial Exposure Val
 
 This document proposes Proof of Efficacy (PoE) as a formal standard for cryptographically verifiable evidence that an AI agent demonstrated measurable, adversarially-tested effectiveness under real conditions - timestamped before execution, witnessed independently, and sealed against post-hoc fabrication.
 
-The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. HACKERverse® first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under CC BY 4.0. Certification authority is retained by Nebulonium, Inc. (d/b/a HACKERverse®) under the ProofStamp mark.
+The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. HACKERverse® first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under Apache License 2.0. Certification authority is retained by Nebulonium, Inc. (d/b/a HACKERverse®) under the ProofStamp mark.
 
 The author, Craig Ellrod, brings more than 30 years of offensive security experience to this standard - spanning system and device testing under adversarial conditions, red team operations, and security validation across Cisco, Armor Defense, JupiterOne, and Cequence Security. Craig's work on test environments and test products, including the System Under Test (SUT) methodology, dates back to 2004 and was documented in his book Technical Marketing. DKP is the formalization of that practice into a cryptographically verifiable, independently witnessed protocol.
 
@@ -214,7 +214,7 @@ ZKP proves computation. DKP proves temporal reality. ZKP cannot establish that a
 
 ### 6.1 Standard vs. Certification
 
-This standard is published under Creative Commons Attribution 4.0 International (CC BY 4.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to HACKERverse® / Nebulonium, Inc.
+This standard is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to HACKERverse® / Nebulonium, Inc.
 
 Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Nebulonium, Inc. (d/b/a HACKERverse®). The standard is open. The stamp is not.
 
@@ -269,6 +269,6 @@ Founder and CEO, Nebulonium, Inc. (HACKERverse® / World Hacker Games™)
 
 HACKERverse®.ai | ProofRegister.com
 
-License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License: Apache License 2.0 (Apache License 2.0)
 
 > *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Nebulonium, Inc. (d/b/a HACKERverse®).*
