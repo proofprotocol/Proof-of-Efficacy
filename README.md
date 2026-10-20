@@ -251,13 +251,14 @@ The following timeline establishes proof of the Proof Economy category and the D
 
 - 2004: Craig Ellrod begins offensive security practice grounded in adversarial validation of systems and devices under test (SUT/DUT). This constitutes the foundational prior art from which DKP emerges.
 - 2004–2025: Twenty-plus years of red team engagements, penetration testing, and adversarial security validation at Cisco, Armor Defense, JupiterOne, and Cequence Security. Each engagement produces informal efficacy proof. DKP formalizes this practice.
+- 2022 to 2023: Control-present versus control-absent testing committed on 18 January 2022 (surfd4wg/kali, now public), and live red-team evaluations of vendor products replacing scripted demos at the World Hacker Games (2023). Dated evidence: https://github.com/proofprotocol/PROOF-OF-EFFICACY-LINEAGE-PUBLIC
 - 18 September 2025: Continuous Autonomous Evaluation (CAE) published as a category definition. Archived by the Internet Archive 6 October 2025: https://web.archive.org/web/20251006175845/https://blog.hackerverse.ai/2025/09/18/continuous-autonomous-evaluation-cae-the-next-category-in-cybersecurity/
 - 25 September 2025: Proof Economy published as a category definition. Archived 6 October 2025: https://web.archive.org/web/20251006161031/https://blog.hackerverse.ai/2025/09/25/the-proof-economy-proof-is-the-new-currency-hackerverse-at-techcrunch-disrupt/
 - 9 October 2025: The CAE Manifesto published. Archived 9 November 2025: https://web.archive.org/web/20251109060700/https://blog.hackerverse.ai/2025/10/09/the-cae-manifesto-welcome-to-the-proof-economy/
 - 23 October 2025: The Proof Economy Manifesto published. Archived 9 November 2025: https://web.archive.org/web/20251109065612/https://blog.hackerverse.ai/2025/10/23/the-proof-economy-manifesto/
 - 1 January 2026: First independent temporal anchor recorded against NIST Randomness Beacon pulse 1595005, verifiable at https://beacon.nist.gov/beacon/2.0/chain/2/pulse/1595005
 - February 28, 2026: Earliest provisional patent application filed (HV-PROV-001). Six total provisional applications filed (HV-PROV-001 through HV-PROV-006), covering the DKP Protocol, Proof Exchange, AgentTwin, and Proof Correlation ID (PCID) architecture. Patent conversion deadlines: February–March 2027.
-- March 24, 2026: Gartner releases the Adversarial Exposure Validation (AEV) category - ten months after HACKERverse® coined the Proof Economy and Continuous Adversarial Evaluation (CAE) categories.
+- March 24, 2026: Gartner releases the Adversarial Exposure Validation (AEV) category - about six months after HACKERverse® first published the CAE and Proof Economy categories.
 - May 26, 2026: HACKERverse® registered in DoD CDAO Tradewinds at TRL 7, awardable.
 - July 2026: This standards proposal published.
 
