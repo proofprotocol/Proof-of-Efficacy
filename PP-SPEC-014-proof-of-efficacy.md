@@ -2,7 +2,7 @@
 ### A Standards Proposal for Adversarially-Verified AI Agent Behavior
 
 **Version:** 0.1 - Public Draft  
-**Issued by:** Craig Thomas Ellrod.  
+**Issued by:** Craig Thomas Ellrod  
 **Author:** Craig Ellrod, Founder & CEO  
 **License:** Apache License 2.0 (Apache License 2.0)  
 **Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.  
@@ -15,7 +15,7 @@ Existing AI governance frameworks - including the Proof of Control Initiative (P
 
 This document proposes Proof of Efficacy (PoE) as a formal standard for cryptographically verifiable evidence that an AI agent demonstrated measurable, adversarially-tested effectiveness under real conditions - timestamped before execution, witnessed independently, and sealed against post-hoc fabrication.
 
-The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. Craig Ellrod first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under Apache License 2.0. Certification authority is retained by Craig Ellrod under the ProofStamp mark.
+The underlying mechanism is the Defensible Knowledge Proof (DKP) protocol. Craig Ellrod first published the Continuous Autonomous Evaluation (CAE) category on 18 September 2025 and the Proof Economy category on 25 September 2025. Both were captured by the Internet Archive on 6 October 2025 and are independently verifiable at the URIs cited in Section 8. Gartner released its Adversarial Exposure Validation (AEV) category on 24 March 2026 - six months later. This proposal is offered as an open standard under Apache License 2.0. Certification authority is retained by Craig Thomas Ellrod under the ProofStamp mark.
 
 The author, Craig Ellrod, brings more than 30 years of offensive security experience to this standard - spanning system and device testing under adversarial conditions, red team operations, and security validation across Cisco, Armor Defense, JupiterOne, and Cequence Security. Craig's work on test environments and test products, including the System Under Test (SUT) methodology, dates back to 2004 and was documented in his book Technical Marketing. DKP is the formalization of that practice into a cryptographically verifiable, independently witnessed protocol.
 
@@ -59,9 +59,9 @@ The following terms are defined for the purposes of this standard:
 | Proof of Efficacy (PoE) | A cryptographically verifiable record demonstrating that an AI agent's action was committed before execution, witnessed independently, and produced a measurable outcome under adversarial conditions. |
 | Defensible Knowledge Proof (DKP) | The five-tier corroboration protocol developed by Craig Ellrod that implements PoE: Activated, Committed, Witnessed, Analyzed, Sealed. |
 | NIST Randomness Beacon | The NIST Interoperability Beacon, a publicly verifiable source of randomness used as a temporal anchor for pre-execution commitments. |
-| ProofStamp | The Craig Ellrod certification mark issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
-| ProofRegister | The Craig Ellrod public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
-| ProofVault | The Craig Ellrod private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
+| ProofStamp | The certification mark issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
+| ProofRegister | The public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
+| ProofVault | The private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
 | Post-Hoc Fabrication | The act of constructing evidence of efficacy after the outcome is known. PoE is architecturally designed to make post-hoc fabrication cryptographically detectable. |
 
 ## 3. The Proof of Efficacy Standard
@@ -211,11 +211,11 @@ ZKP proves computation. DKP proves temporal reality. ZKP cannot establish that a
 
 This standard is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
 
-Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Craig Ellrod. The standard is open. The stamp is not.
+Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Craig Thomas Ellrod. The standard is open. The stamp is not.
 
 ### 6.2 ProofStamp
 
-ProofStamp is the Craig Ellrod certification mark issued upon successful completion of a DKP pipeline. ProofStamp functions as both a visual badge and a verifiable credential anchored in ProofRegister. Enterprises, AI vendors, and regulators can independently verify any ProofStamp by querying ProofRegister with the associated record hash.
+ProofStamp is the certification mark of Craig Thomas Ellrod issued upon successful completion of a DKP pipeline. ProofStamp functions as both a visual badge and a verifiable credential anchored in ProofRegister. Enterprises, AI vendors, and regulators can independently verify any ProofStamp by querying ProofRegister with the associated record hash.
 
 ### 6.3 ProofRegister
 
@@ -229,7 +229,7 @@ ProofVault contents are produced on demand for audit, litigation, regulatory rev
 
 ## 7. Governance and Working Group
 
-Craig Ellrod invites comment and participation from:
+Craig Thomas Ellrod invites comment and participation from:
 
 - POCI founding members and the Advanced AI Society
 - CSA AARM working group participants
@@ -237,7 +237,7 @@ Craig Ellrod invites comment and participation from:
 - Enterprise AI buyers, AI vendors, and independent security researchers
 Contributions to this standard that result in adopted specification language will be credited. Contributors do not acquire IP rights to the DKP protocol, ProofStamp mark, or ProofRegister platform.
 
-Working group inquiries: craigellrod.com
+Working group inquiries: CraigEllrod@gmail.com
 
 ## 8. Prior Art and Timeline
 
@@ -261,9 +261,10 @@ The following timeline establishes proof of the Proof Economy category and the D
 
 Craig Ellrod
 
+Original inventor, Proof Protocol
 
-craigellrod.com | ProofRegister.com
+ProofRegister.com
 
 License: Apache License 2.0 (Apache License 2.0)
 
-> *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Ellrod.*
+> *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Thomas Ellrod.*
