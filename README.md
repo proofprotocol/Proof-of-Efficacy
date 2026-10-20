@@ -66,8 +66,8 @@ The following terms are defined for the purposes of this standard:
 | Defensible Knowledge Proof (DKP) | The five-tier corroboration protocol developed by Craig Ellrod that implements PoE: Activated, Committed, Witnessed, Analyzed, Sealed. |
 | NIST Randomness Beacon | The NIST Interoperability Beacon, a publicly verifiable source of randomness used as a temporal anchor for pre-execution commitments. |
 | ProofStamp | A certification mark of Craig Thomas Ellrod, issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
-| ProofRegister | The Craig Ellrod public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
-| ProofVault | The Craig Ellrod private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
+| ProofRegister | The public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
+| ProofVault | The private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
 | Post-Hoc Fabrication | The act of constructing evidence of efficacy after the outcome is known. PoE is architecturally designed to make post-hoc fabrication cryptographically detectable. |
 
 ## 3. The Proof of Efficacy Standard
@@ -234,14 +234,14 @@ ProofVault contents are produced on demand for audit, litigation, regulatory rev
 
 ## 7. Governance and Working Group
 
-Craig Ellrod invites comment and participation from:
+Craig Thomas Ellrod invites comment and participation from:
 
 - NIST, ISO, IEEE, and Linux Foundation standards bodies
 - Enterprise AI buyers, AI vendors, and independent security researchers
 
 Contributions to this standard that result in adopted specification language will be credited. Contributors do not acquire IP rights to the DKP protocol, ProofStamp mark, or ProofRegister platform.
 
-Working group inquiries: craigellrod.com
+Working group inquiries: CraigEllrod@gmail.com
 
 ## 8. Prior Art and Timeline
 
@@ -265,8 +265,9 @@ The following timeline establishes proof of the Proof Economy category and the D
 
 Craig Ellrod
 
+Original inventor, Proof Protocol
 
-craigellrod.com | ProofRegister.com
+ProofRegister.com
 
 License: Apache License 2.0 (Apache License 2.0)
 
