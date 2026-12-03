@@ -259,7 +259,7 @@ The following timeline establishes proof of the Proof Economy category and the D
 - 9 October 2025: The CAE Manifesto published. Archived 9 November 2025: Internet Archive capture 20251109060700
 - 23 October 2025: The Proof Economy Manifesto published. Archived 9 November 2025: Internet Archive capture 20251109065612
 - 1 January 2026: First independent temporal anchor recorded against NIST Randomness Beacon pulse 1595005, verifiable at https://beacon.nist.gov/beacon/2.0/chain/2/pulse/1595005
-- February 28, 2026: Earliest provisional patent application filed (HV-PROV-001). Six total provisional applications filed (HV-PROV-001 through HV-PROV-006), covering the DKP Protocol, Proof Exchange, AgentTwin, and Proof Correlation ID (PCID) architecture. Patent conversion deadlines: February–March 2027.
+- February 28, 2026: Earliest provisional patent application filed (PROV-001). Six total provisional applications filed (PROV-001 through PROV-006), covering the DKP Protocol, Proof Exchange, AgentTwin, and Proof Correlation ID (PCID) architecture. Patent conversion deadlines: February–March 2027.
 - March 24, 2026: Gartner releases the Adversarial Exposure Validation (AEV) category - about six months after Craig Ellrod first published the CAE and Proof Economy categories.
 - May 26, 2026: Craig Ellrod's solution registered in DoD CDAO Tradewinds at TRL 7, awardable.
 - July 2026: This standards proposal published.
