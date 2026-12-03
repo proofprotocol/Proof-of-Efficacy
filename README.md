@@ -7,7 +7,7 @@
 **Document ID:** PP-SPEC-014
 **Issued by:** Craig Thomas Ellrod.
 **Author:** Craig Ellrod, Founder & CEO
-**License:** Apache License 2.0 (Apache License 2.0)
+**License:** CC BY 4.0 (earlier releases Apache License 2.0)
 **Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.
 
 ---
@@ -214,7 +214,7 @@ ZKP proves computation. DKP proves temporal reality. ZKP cannot establish that a
 
 ### 6.1 Standard vs. Certification
 
-This standard is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
+This standard is published under CC BY 4.0 (earlier releases Apache License 2.0). Any party may implement, reference, or build upon it without restriction, provided attribution is given to Craig Thomas Ellrod.
 
 Certification against this standard - the right to carry the ProofStamp mark - is a separate function retained by Craig Thomas Ellrod. The standard is open. The stamp is not.
 
@@ -270,6 +270,6 @@ Original inventor, Proof Protocol
 
 ProofRegister.com
 
-License: Apache License 2.0 (Apache License 2.0)
+License: CC BY 4.0 (earlier releases Apache License 2.0)
 
 > *This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Thomas Ellrod.*
