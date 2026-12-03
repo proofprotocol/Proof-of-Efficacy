@@ -42,7 +42,7 @@ Without proof of efficacy, AI governance is a well-documented liability, not a v
 
 ### 1.3 Market Conditions
 
-As of mid-2025, no multi-stakeholder standard for AI agent efficacy verification exists. The Linux Foundation, ISO, NIST, IEEE, and CEN/CENELEC have confirmed the gap in the control domain. The efficacy domain is a superset of that gap.
+As of mid-2025, no multi-stakeholder standard for AI agent efficacy verification exists. Published work from the Linux Foundation, ISO, NIST, IEEE and CEN/CENELEC does not yet define such a standard for the control domain. The efficacy domain is a superset of that gap.
 
 Without a standard, any vendor can claim its AI agents are effective. With a standard, those claims are testable. This is the same structural condition that motivated the Open Source Initiative's definition work in the late 1990s and POCI's formation in 2025.
 
