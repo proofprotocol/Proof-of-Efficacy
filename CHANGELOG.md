@@ -3,6 +3,7 @@
 ## 2026-12-02 (CC BY 4.0 release)
 - First CC BY 4.0 release (Proof Protocol License 1.1, Part A6): from the December 2, 2026 release, the specification text, schemas and test vectors are licensed under CC BY 4.0. The version number is unchanged; the release date identifies it. Earlier releases remain under the Apache License 2.0, and rights already granted under it are not withdrawn.
 - LICENSE.md A6: the Apache-to-CC BY cut-over for each Specification is its first CC BY 4.0 release named in CHANGELOG.md, not a single date.
+- PP-SPEC-014 v0.2: the DKP tier table lists tier names and one-line descriptions; what each tier records, who produces it and what ProofVault holds moved to the proprietary reference implementation. Verification submission follows the reference implementation.
 
 ## 2026-12-02 (licensing)
 - License: Proof Protocol License 1.1 (LICENSE.md). Specification versions published here before December 2, 2026 remain under the Apache License 2.0 (Part A6). The next version released is the first under CC BY 4.0 (LICENSE-CC-BY-4.0.md). Contributions are now made under CC BY 4.0 (Part A4).

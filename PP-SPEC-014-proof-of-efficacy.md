@@ -1,9 +1,9 @@
 # PROOF OF EFFICACY
 ### A Standards Proposal for Adversarially-Verified AI Agent Behavior
 
-**Version:** 0.1 - Public Draft  
+**Version:** 0.2 - Public Draft  
 **Issued by:** Craig Thomas Ellrod  
-**Author:** Craig Ellrod, Founder & CEO  
+**Author:** Craig Ellrod  
 **License:** CC BY 4.0 (earlier releases Apache License 2.0)  
 **Categories first published:** September 2025 (Continuous Autonomous Evaluation, 18 September; Proof Economy, 25 September). Independently archived by the Internet Archive, October 2025.  
 
@@ -57,11 +57,11 @@ The following terms are defined for the purposes of this standard:
 | Adversarial Condition | An environment in which an opposing actor, system, or force is actively attempting to prevent, subvert, or exploit the agent's action. |
 | Pre-Execution Commitment | A cryptographic hash of the agent's intended action, submitted to a publicly verifiable randomness beacon before execution begins. This establishes temporal proof that the claim was made before the outcome was known. |
 | Proof of Efficacy (PoE) | A cryptographically verifiable record demonstrating that an AI agent's action was committed before execution, witnessed independently, and produced a measurable outcome under adversarial conditions. |
-| Defensible Knowledge Proof (DKP) | The five-tier corroboration protocol developed by Craig Ellrod that implements PoE: Activated, Committed, Witnessed, Analyzed, Sealed. |
+| Defensible Knowledge Proof (DKP) | The five-tier protocol developed by Craig Ellrod that implements PoE: Activated, Committed, Witnessed, Analyzed, Sealed. |
 | NIST Randomness Beacon | The NIST Interoperability Beacon, a publicly verifiable source of randomness used as a temporal anchor for pre-execution commitments. |
 | ProofStamp | The certification mark issued upon successful completion of a DKP pipeline, functioning as a verifiable credential anchored in ProofRegister. |
-| ProofRegister | The public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Provides independent verification of issued ProofStamps without exposing corroborating artifacts. |
-| ProofVault | The private artifact store containing the raw corroborating body of evidence for each DKP tier - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
+| ProofRegister | The public registry of sealed DKP records. Contains only cryptographic hash values for each tier - no raw evidence. Publicly queryable. Allows anyone to verify an issued ProofStamp without access to the underlying evidence. |
+| ProofVault | The private artifact store holding the evidence behind each sealed record. Access-controlled and not publicly exposed. Contents produced on demand for audit, litigation, regulatory review, or certification. |
 | Post-Hoc Fabrication | The act of constructing evidence of efficacy after the outcome is known. PoE is architecturally designed to make post-hoc fabrication cryptographically detectable. |
 
 ## 3. The Proof of Efficacy Standard
@@ -85,7 +85,7 @@ A conformant PoE implementation MUST:
 - Record the beacon pulse value and timestamp at the moment of commitment.
 - Execute the action in an environment that includes at least one adversarial condition as defined in Section 2.
 - Produce a measurable outcome record that can be independently evaluated against the pre-execution commitment.
-- Submit the complete record - commitment, beacon value, execution log, and outcome - to an independent witness for verification.
+- Submit the complete record - commitment, beacon value, execution log, and outcome - for verification as specified in Craig Thomas Ellrod's proprietary reference implementation.
 - Seal the record with a cryptographic hash chain that renders post-hoc modification detectable.
 - Publish the sealed record to a publicly queryable registry.
 #### 3.2.2 SHOULD Requirements
@@ -104,19 +104,21 @@ A conformant PoE implementation MAY:
 - Use ProofStamp as the certification mark upon successful completion.
 - Register sealed records in ProofRegister for public query.
 - Align with AARM Attested tier requirements for agentic AI authorization contexts.
-### 3.3 The DKP Five-Tier Corroboration Model
+### 3.3 The DKP Five-Tier Model
 
 The Defensible Knowledge Proof protocol implements the PoE standard through five sequential tiers. Each tier is a necessary condition for the next. No tier may be skipped.
 
 > *Note: Sequence markers T0 through T4 are relative indicators of ordering only. They imply no specific timing, duration, or interval between tiers.*
 
-| Tier | Name | Description | ProofRegister (Public Hash Values) | ProofVault (Private Corroborating Evidence) |
-|------|------|-------------|-------------------------------------|---------------------------------------------|
-| 1 | Activated | The agent is initialized, the adversarial environment is confirmed active, and the intended action is defined. | Session ID hash, environment state hash, agent identity hash. | Agent initialization logs, environment scan artifacts, adversarial condition confirmation. |
-| 2 | Committed | A cryptographic hash of the intended action is submitted to the NIST Randomness Beacon before execution. This is the architectural moat: no competitor can replicate this step without having called the shot before execution. | Pre-execution commitment hash, NIST Beacon pulse value and timestamp. | Full intended action specification, Beacon API response record, PCID. |
-| 3 | Witnessed | An independent party observes execution in real time and signs the witness record. Witness records are hash-chained to the commitment record. | Witness signature hash, hash-chain link to Tier 2 commitment. | Signed witness record, real-time execution log, interface capture artifacts. |
-| 4 | Analyzed | The outcome is evaluated against the pre-execution commitment. Measurable efficacy criteria are applied. The analysis record is signed by an independent analyst. | Analyst signature hash, efficacy verdict hash, hash-chain link to Tier 3. | Signed analyst report, outcome evidence, efficacy measurement data, adversarial condition documentation. |
-| 5 | Sealed | The complete record - Activated through Analyzed - is hash-sealed and published to ProofRegister. The seal is publicly verifiable and tamper-evident. | Final sealed hash of the complete Tier 1-4 chain. Publicly queryable. ProofStamp issued. | Complete corroborating artifact bundle for Tiers 1-4. Access-controlled. Produced on demand for audit, litigation, or regulatory review. |
+| Tier | Name | Description |
+|------|------|-------------|
+| 1 | Activated | The agent is initialized, the adversarial environment is confirmed active, and the intended action is defined. |
+| 2 | Committed | A cryptographic hash of the intended action is submitted to the NIST Randomness Beacon before execution. |
+| 3 | Witnessed | Execution is observed and recorded as it happens. |
+| 4 | Analyzed | The outcome is evaluated against the pre-execution commitment. |
+| 5 | Sealed | The complete record is hash-sealed and published to ProofRegister. ProofStamp issued. |
+
+*What each tier records, who produces it, and what is published versus held in ProofVault are specified in Craig Thomas Ellrod's proprietary reference implementation.*
 
 ### 3.4 Illustrative Example: Interface Capture Analogy
 
@@ -165,7 +167,7 @@ A complete Proof of Efficacy record for any governed AI environment addresses tw
 - Application Agent PoE (MAY): cryptographic proof that the application agent behaved according to policy, was not acting nefariously, and was not successfully targeted by an adversary. This is an optional extension that strengthens the overall proof record.
 Neither proof chain substitutes for the other. An application agent that behaved correctly provides no evidence that the security agent worked - the application agent may have behaved correctly because no attack occurred, or because the attack succeeded and the agent was operating under adversary control. A security agent that produced a clean log provides no evidence of what the application agent actually did.
 
-Both chains must be present, independently witnessed, and temporally anchored before execution. This is the Dual Proof Requirement. No current standard imposes it. PoE does.
+Both chains must be present, witnessed, and temporally anchored before execution. This is the Dual Proof Requirement. No current standard imposes it. PoE does.
 
 ## 5. Relationship to Existing Frameworks
 
@@ -223,9 +225,9 @@ ProofRegister is the public registry of sealed DKP records. It is currently live
 
 ### 6.4 ProofVault
 
-ProofVault is the private, offline storage of corroborating evidence for each DKP tier. ProofVault is not publicly accessible. It contains the raw artifact bundle that supports every sealed hash published in ProofRegister - execution logs, witness signatures, analyst reports, NIST Beacon pulse records, interface capture artifacts, and all supporting documentation generated during the DKP pipeline.
+ProofVault is the private, offline storage of the evidence behind each sealed record. ProofVault is not publicly accessible. It holds the artifacts that support every sealed hash published in ProofRegister.
 
-ProofVault contents are produced on demand for audit, litigation, regulatory review, or certification purposes. The separation of public hash records in ProofRegister from private corroborating evidence in ProofVault is the architecture that enables independent public verification without exposing sensitive operational data.
+ProofVault contents are produced on demand for audit, litigation, regulatory review, or certification purposes. Public hash records in ProofRegister and private evidence in ProofVault are kept separate, so anyone can verify a record without seeing sensitive operational data.
 
 ## 7. Governance and Working Group
 
